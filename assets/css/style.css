@@ -1,0 +1,263 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+/* ======================================= NavBar ================================================== */
+header {
+  z-index: 40;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+.bg-gradient-indigo-violet {
+  background-image: linear-gradient(
+    to bottom right,
+    var(--color-violet-600),
+    var(--color-indigo-600)
+  );
+}
+.shadow-violet-glow {
+  box-shadow:
+    0 10px 15px -3px
+      color-mix(in srgb, var(--color-violet-500), transparent 75%),
+    0 4px 6px -4px color-mix(in srgb, var(--color-violet-500), transparent 75%);
+}
+.btn-vibrant-gradient {
+  background-image: linear-gradient(
+    to right,
+    var(--color-violet-600),
+    var(--color-indigo-600)
+  );
+}
+.btn-vibrant-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px
+    color-mix(in srgb, var(--color-violet-500), transparent 70%);
+  color: #fff;
+}
+.hover\:text-gray-700:hover {
+  color: var(--color-gray-700);
+}
+.hover\:bg-gray-100:hover {
+  background-color: var(--color-gray-100) !important;
+}
+/* ======================================= Main ================================================== */
+
+.hover\:shadow-md:hover {
+  box-shadow:
+    0 4px 6px -1px rgb(0 0 0 / 0.1),
+    0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+}
+.shadow-blue-glow {
+  box-shadow:
+    0 10px 15px -3px color-mix(in srgb, var(--color-blue-500), transparent 75%),
+    0 4px 6px -4px color-mix(in srgb, var(--color-blue-500), transparent 75%);
+}
+.bg-gradient-blue-cool {
+  background-image: linear-gradient(
+    to bottom right,
+    var(--color-blue-500),
+    var(--color-blue-600)
+  );
+}
+.shadow-amber-glow {
+  box-shadow:
+    0 10px 15px -3px color-mix(in srgb, var(--color-amber-500), transparent 75%),
+    0 4px 6px -4px color-mix(in srgb, var(--color-amber-500), transparent 75%);
+}
+.bg-gradient-sunset {
+  background-image: linear-gradient(
+    to bottom right,
+    var(--color-amber-400),
+    var(--color-orange-500)
+  );
+}
+.shadow-rose-glow {
+  box-shadow:
+    0 10px 15px -3px color-mix(in srgb, var(--color-rose-500), transparent 75%),
+    0 4px 6px -4px color-mix(in srgb, var(--color-rose-500), transparent 75%);
+}
+.bg-gradient-fire {
+  background-image: linear-gradient(
+    to bottom right,
+    var(--color-rose-500),
+    var(--color-red-600)
+  );
+}
+.custom-search-input {
+  padding-left: 2.75rem !important;
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+}
+.custom-search-input:focus {
+  color: var(--color-gray-700) !important;
+  border-color: var(--color-violet-500) !important;
+  outline: 0;
+  box-shadow: 0 0 0 2px
+    color-mix(in srgb, var(--color-violet-500), transparent 80%);
+}
+.custom-search-input::placeholder {
+  color: var(--color-gray-400);
+}
+.bg-gradient-creme {
+  background-image: linear-gradient(
+    to right,
+    var(--color-amber-50),
+    var(--color-orange-50)
+  );
+}
+.bg-gradient-blush {
+  background-image: linear-gradient(
+    to right,
+    var(--color-rose-50),
+    var(--color-red-50)
+  );
+}
+.max-h-320px {
+  max-height: 320px;
+}
+.no-scrollbar {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.custom-input {
+  padding: 0.75rem 1rem;
+  background-color: var(--color-gray-50) !important;
+  border: 1px solid var(--color-gray-200) !important;
+  border-radius: 0.75rem !important;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+.custom-input:focus {
+  background-color: #fff !important;
+  border-color: var(--color-violet-500) !important;
+  box-shadow: 0 0 0 2px
+    color-mix(in srgb, var(--color-violet-500), transparent 80%) !important;
+  outline: none;
+}
+.btn-close-custom {
+  background: none;
+  border: none;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: var(--color-gray-400);
+  transition: 0.2s;
+}
+.btn-close-custom:hover {
+  background-color: var(--color-gray-100);
+  color: var(--color-gray-600);
+}
+.hover\:bg-gray-200:hover {
+  background-color: var(--color-gray-200);
+}
+.modal-backdrop.show {
+  background-color: rgba(17, 24, 39, 0.6) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  opacity: 1 !important;
+}
+.custom-check-amber:checked {
+  background-color: var(--color-amber-400);
+  border-color: var(--color-amber-400);
+  box-shadow: 0 !important;
+}
+.custom-check-rose:checked {
+  background-color: var(--color-rose-500);
+  border-color: var(--color-rose-500);
+}
+.custom-check-rose:focus,
+.custom-check-amber:focus {
+  border-color: var(--color-gray-200) !important;
+  box-shadow: none !important;
+}
+.hover\:shadow-lg:hover {
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1) !important;
+}
+.hover\:border-gray-200:hover {
+  border-color: var(--color-gray-200);
+}
+.bg-gradient-indigo500-violet {
+  background-image: linear-gradient(
+    to bottom right,
+    var(--color-indigo-500),
+    var(--color-violet-600)
+  );
+}
+.status-badge-heart {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 1.35rem;
+  height: 1.35rem;
+}
+.status-badge-star {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 1.35rem;
+  height: 1.35rem;
+}
+.status-badge-heart i,
+.status-badge-star i {
+  font-size: 8px;
+}
+.fa-phone.text-blue-600 {
+  font-size: 9px;
+}
+.fa-envelope.text-violet-600 , .fa-location-dot.text-emerald-600 {
+  font-size: 10px;
+}
+.bg-gray-50-80 {
+    background-color: color-mix(in srgb, var(--color-gray-50), transparent 20%);
+}
+.hover\:bg-emerald-100:hover {
+  background-color: var(--color-emerald-100);
+}
+.hover\:bg-violet-100:hover {
+  background-color: var(--color-violet-100);
+}
+.hover\:text-amber-400:hover {
+  color: var(--color-amber-400);
+}
+.hover\:text-rose-500:hover {
+  color: var(--color-rose-500);
+}
+.hover\:bg-indigo-50:hover {
+  background-color: var(--color-indigo-50);
+}
+.hover\:text-indigo-600:hover {
+  color: var(--color-indigo-600);
+}
+.hover\:bg-rose-50:hover {
+  background-color: var(--color-rose-50);
+}
+.hover\:text-rose-600:hover {
+  color: var(--color-rose-600);
+}
+.hover\:bg-amber100:hover {
+  background-color: var(--color-amber-100);
+}
+.hover\:bg-rose-100:hover {
+  background-color: var(--color-rose-100);
+}
+.hover\:bg-amber-50:hover {
+  background-color: var(--color-amber-50);
+}
+.hover\:bg-emerald-500:hover {
+  background-color: var(--color-emerald-500);
+}
+.hover\:text-white:hover {
+  color: #fff;
+}
+.hover\:bg-rose-500:hover {
+  background-color: var(--color-rose-500);
+}
